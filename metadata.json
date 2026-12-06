@@ -1,0 +1,6 @@
+{
+  "name": "Checklist Tático de Contratações (Lei nº 14.133/2021)",
+  "description": "Ferramenta tática de instrução e revisão processual para licitações e contratações diretas no TJCE conforme a Lei nº 14.133/2021.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
