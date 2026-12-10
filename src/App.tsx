@@ -438,14 +438,14 @@ export default function App() {
               }`}
             >
               <Network className="h-3.5 w-3.5" />
-              <span>Árvore 3D do Fluxo</span>
+              <span>Fluxo 3D (Constelação / Árvore)</span>
             </button>
           </div>
 
           <p className="text-xs text-slate-500">
             {viewMode === 'list'
               ? 'Conferência rápida item a item com revelação progressiva.'
-              : 'Mapa tridimensional interativo do caminho seguido e do atendimento por portão.'}
+              : 'Alterne entre Constelação de Galhos, Árvore ou Órbita 3D e clique em qualquer ponto para acender ou inspecionar.'}
           </p>
         </div>
 
@@ -457,6 +457,7 @@ export default function App() {
             responses={state.responses}
             summary={summary}
             sobrietyMode={state.sobrietyMode}
+            onChangeStatus={handleStatusChange}
             onJumpToItem={handleJumpToItemFrom3D}
             onJumpToGate={handleJumpToGateFrom3D}
           />
